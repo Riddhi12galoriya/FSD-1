@@ -1,28 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
 </head>
+
 <body>
-    <button type="button" class="btn btn-primary" data-bs-target="#abc" data-bs-toggle="modal">Launch demo modal</button>
+    <button type="button" class="btn btn-primary" data-bs-target="#abc" data-bs-toggle="modal">Launch demo
+        model</button>
     <div class="modal fade" id="abc">
         <div class="modal-dialog">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h1 class="modal-title fs-2">Modal Title</h1>
+                    <h1 class="modal-title fs-2">Model 1</h1>
                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                 </div>
-                <div class="modal-body">This is a modal demo</div>
+                <div class="modal-body">Ekaksh Singh Ranawat and Isha Singhania are the Protagonists of Pain and Cure.</div>
                 <div class="modal-footer">
-                    <button class="btn btn-success" data-bs-dismiss="modal">Close</button>
+                    <button class="btn btn-success" data-bs-dismiss="modal" data-bs-target="#bcd" data-bs-toggle="modal">Next</button>
+                    <button class="btn btn-secondary">Save the Changes</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="bcd">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-2">Model 2</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">Pain and Cure is a book written by Sublime Writes.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-success" data-bs-dismiss="modal" data-bs-target="#abc" data-bs-toggle="modal">Next</button>
                     <button class="btn btn-secondary">Save the Changes</button>
                 </div>
             </div>
         </div>
     </div>
 </body>
+
 </html>
