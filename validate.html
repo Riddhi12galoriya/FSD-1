@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container py-4">
+        <form class="was-validated">
+            <div class="row">
+                <div class="col-md-6 mt-5">
+                    <label class="form-control">City</label>
+                    <input type="text" class="form-control" placeholder="enter city" required>
+                    <div class="valid-feedback">City looks good!!</div>
+                    <div class="invalid-feedback">Please Enter a valid city!!</div>
+                </div>
+                <div class="col-md-6 mt-5">
+                    <label class="form-control">State</label>
+                    <select class="form-select" required>
+                        <option value="">Choose--</option>
+                        <option>Gujarat</option>
+                        <option>Rajasthan</option>
+                        <option>Maharashtra</option>
+                        <option>Punjab</option>
+                        
+                    </select>
+                    <div class="valid-feedback">City looks good!!</div>
+                    <div class="invalid-feedback">Please Enter a valid city!!</div>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
