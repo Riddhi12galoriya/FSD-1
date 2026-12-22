@@ -1,0 +1,39 @@
+<!-- Function is a group of reusable code that we can call anywhere in program to reduce repetition and improve quality. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script language="javascript" type="text/javascript">
+        //Function Triggered by an Event (Button Click):
+        function ShowMessage(a,b){
+            alert( a + "" + b)
+        }
+
+        // Function called explicitly from JS- Code
+        function add(a,b){return a+b;}
+        let result = add(5,20);
+        document.write(result)
+
+        // // Automatically Executed Function 
+        (function(){console.log("Welcome to our Website <br>");})();
+
+        // One function calling another function
+        function info(first, last){
+            var full = first + " " + last;
+            return full;
+        };
+        function burgundy(){var result = info("ABC","XYZ");
+            document.write(result);
+        };
+
+        
+    </script>
+</head>
+<body>
+    <input type="button" value="Click Me" onclick="ShowMessage(5,20)//function name">
+    <input type="button" value="Click Me" onclick="burgundy()//function name">
+    
+</body>
+</html>
