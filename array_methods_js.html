@@ -1,0 +1,47 @@
+<!-- The Array Methods are: 
+1) push(): to add element to array.
+2) pop(): to remove element from array.
+3) map(): transform.
+4) filter(): It filters the data from the given data.
+5) forEach(): printout
+6) includes(): It gives true / false
+7) find(): It finds the id and prints it.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script language="javascript" type="text/javascript">
+        let fruits= ["cherry", "blueberries"];
+        fruits.push("kiwi");
+        console.log(fruits);
+
+        let a = fruits.pop();
+        console.log(fruits);
+        console.log(a);
+
+        let nums = [1,2,3,4,5];
+        let squares = nums.map(num => num * num)
+        console.log(squares)
+
+        let age = nums.filter(a=> a >= 3)
+        console.log(age)
+
+        nums.forEach(name => {console.log("Number" + name);});
+        console.log(nums.includes("1"));
+
+        let users = [
+            {id:1, name:"Arnav"},
+            {id:2, name:"Anirudhh"},
+            {id:3, name:"Ayushmaan"},
+            {id:4, name:"Aditya"}
+        ];
+        let user = users.find(u => u.id===2);
+        console.log(user)                                                                                                                                         
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
