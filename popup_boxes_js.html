@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script lang="javascript" type="text/javascript">
+        // alert
+        function abc(){
+            alert("This is a warning message!!");
+            document.write("Warning!!");
+        }
+
+        // confirm
+        function bcd(){
+            res = confirm("Do you want to continue?");
+            if (res==true){
+                document.write("User wants");
+                return True;
+            }
+            else{
+                document.write("User doesnot want");
+                return False;
+            }
+        }
+
+        // prompt
+        function cde(){
+            var result = prompt("Enter your Name","Your Name Here");
+            document.write("You Entered:" +result);
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="Alert" onclick="abc()">
+    <br><br><br>
+    <input type="button" value="Confirm" onclick="bcd()">
+    <br><br><br>
+    <input type="button" value="Prompt" onclick="cde()">
+    
+</body>
+</html>
