@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <script lang="javascript" type="text/javascript">
+        // function call without parameter
+        function down(){
+            document.getElementById("test").innerHTML="Mouse Down";
+        }
+
+        // function call with this as parameter
+        function up(x){
+            x.innerHTML="Mouse UP";
+            x.style.color="green";
+        }
+    </script>
+    <!-- function call without parameter -->
+    <p onmousedown="down()" id="test">On Mouse DOWN</p>
+
+    <!-- Fucntion call with this as parameter -->
+     <p onmouseup="up(this)">On Mouse UP</p>
+
+     <!-- Inline JS -->
+      <p onmouseover="this.style.color='red'; this.innerHTML='Mouse Over'">Mouse Over</p>
+</body>
+</html>
