@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- <body id="abc"> -->
+    <!-- <select onchange="show(this)">
+        <option value="" readonly>----Select Color----</option>
+        <option value="Burgundy">BURGUNDY</option>
+        <option value="Blue">BLUE</option> -->
+    <!-- </select> -->
+    <!-- <button onclick="check(event)">Click</button> -->
+<body onkeypress="keyCheck(event)">
+    <form action="" onsubmit="stop(event)">
+        <input type="submit" value="submit">
+    </form>
+    <script>
+        // Event Target
+        // function show(e){alert(`Your Selected Color is ${e.value}`);}
+        // function show(e){abc.bgColor=e.value;}
+        
+        // Event.type
+        // function check(e){alert(e.type);}
+
+        // Event.key
+        // function keyCheck(e){
+        //     alert(`key pressed ${e.key}`)
+        // }
+
+        // event.preventDefault()
+        function stop(e){
+            e.preventDefault();
+            alert("Form Submission Stopped");
+        }
+    </script>
+</body>
+</html>
