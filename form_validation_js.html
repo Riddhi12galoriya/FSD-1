@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="f1" onsubmit="return fun()">
+        <input type="text" name="t1" id="i1">
+        <input type="submit">
+    </form>
+    <script>
+        function fun(){
+            //Method 1
+            // obj = document.form_name.Elementname.value;
+        //     var obj = document.f1.t1.value;
+        //     document.write(obj);
+
+        // Method 2
+        // obj = document.forms["form_name"]["Element_name"].value
+        // var obj = document.forms["f1"]["t1"].value;
+        // alert("obj");
+    
+        // Method 3
+        // var obj = document.getElementById("i1").value
+        var obj = document.getElementById("i1").value;
+        alert("obj");
+
+    }
+
+    </script>
+</body>
+</html>
