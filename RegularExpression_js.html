@@ -1,0 +1,34 @@
+<!-- Also known as Regex -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fun(){
+            pat = /[^0-9]/;   //String must contain abc anywhere in whole string
+        // /abc/ : must contain abc together in whole string and case-sensitive;
+        // /abc/i : must contain abc together in whole string and case-insensitive;
+        // /[abc]/ : must contain only one letter from abc together in whole string;
+        // /[^abc]/ : must not contain abc;
+        // /[0-9]/ : Digits must be present along with characters;
+        // /[^0-9]/ : Only digit not allowed;
+        // /^A/: Must start with A;
+        // /t$/:must end with t;
+        // /^\d{10}$/: only 10 digit allowed; here d=digit;
+        
+        u = document.getElementById("t1").value;
+        if(pat.test(u)){
+            alert("Pattern Matched!!")
+        }
+        else{
+            alert("Not Match")}
+        }
+    </script>
+    <input type="text" id="t1">
+    <input type="submit" onclick="fun()">
+</body>
+</html>
