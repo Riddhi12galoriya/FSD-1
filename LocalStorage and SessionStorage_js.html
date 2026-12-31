@@ -1,0 +1,50 @@
+<!-- How to save, update, retrieve and clear data? -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <script>
+        // Local Storage
+        // // save
+        // localStorage.setItem("Username","Rishu");
+
+        // // Retrieve
+        // let user = localStorage.getItem("Username");
+        // document.write(user);
+
+        // localStorage.setItem("Username1","Rishu1");
+
+        // // update
+        // localStorage.setItem("Username","Sameer Singh Shekhawat");
+
+        // // delete one item
+        // localStorage.removeItem("Username1");
+
+        // // clear all
+        // localStorage.clear();
+
+        // Session Storage
+        // save
+        sessionStorage.setItem("Username","Advait Rajvansh");
+
+        // Retrieve
+        let user = sessionStorage.getItem("Username");
+        document.write(user);
+
+        sessionStorage.setItem("Username1","Abi")
+
+        // update
+        sessionStorage.setItem("Username1","Sameer Singh Shekhawat");
+
+        // delete
+        sessionStorage.removeItem("Username1");
+
+        // clear
+        sessionStorage.clear();
+    </script>
+ </body>
+ </html>
