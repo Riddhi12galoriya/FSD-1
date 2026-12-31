@@ -1,0 +1,30 @@
+<!-- Create a small HTML page where:
+You store two fields in sessionStorage:
+username = "lj"
+email = "lj@example.com"
+Retrieve and display the stored username in the console.
+Remove only the email field from sessionStorage, then print the remaining 
+data in the console. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        sessionStorage.setItem("username","lj");
+        sessionStorage.setItem("email","lj@example.com");
+        
+        let user = sessionStorage.getItem("username");
+        console.log(user);
+
+        sessionStorage.removeItem("email");
+
+        console.log(user);
+
+    </script>
+</body>
+</html>
